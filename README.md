@@ -1,44 +1,32 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Nappy — Desenvolvedor e fundador da N7 System" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://n7system.com.br/"><img src="https://img.shields.io/badge/N7_System-16132B?style=for-the-badge&logo=googlechrome&logoColor=C4B5FD" alt="N7 System"></a>
-  <img src="https://img.shields.io/badge/Brasil-16132B?style=for-the-badge&logo=googlemaps&logoColor=22D3EE" alt="Brasil">
+  <img src="./assets/profile-cover.gif" alt="Iann — Desenvolvimento digital, fundador da N7 System" width="100%">
 </p>
 
 ## Sobre mim
 
-Olá, sou o **Nappy**, desenvolvedor e fundador da **N7 System**. Crio experiências digitais com foco em sites, SaaS, aplicativos, APIs e automações.
+Desenvolvedor e fundador da [N7 System](https://n7system.com.br/). Trabalho com experiências web, aplicativos, APIs e automações.
 
-Gosto de unir desenvolvimento, design e inteligência artificial para transformar ideias em produtos úteis e agradáveis de usar.
+Tenho interesse em design digital, inteligência artificial e no desenvolvimento de produtos para a web.
 
-## Tecnologias
+## Linguagens
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-16132B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-16132B?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Node.js-16132B?style=flat-square&logo=nodedotjs&logoColor=8CC84B" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express-16132B?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express">
-  <img src="https://img.shields.io/badge/CSS3-16132B?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3">
-  <img src="https://img.shields.io/badge/Git-16132B?style=flat-square&logo=git&logoColor=F05032" alt="Git">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&labelColor=242830" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML-E67E50?style=for-the-badge&labelColor=242830" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-62A9E9?style=for-the-badge&labelColor=242830" alt="CSS">
 </p>
 
-## Projeto em destaque
+## Ferramentas e frameworks
 
-### [TechStore](https://github.com/nappy77/nappy)
-
-Loja virtual responsiva de eletrônicos com catálogo, carrinho, temas claro e escuro e API em Node.js.
-
-**Tecnologias:** React · Node.js · Express · CSS
-
-## Atividade no GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nappy77&show_icons=true&bg_color=16132B&title_color=C4B5FD&text_color=E0E7FF&icon_color=22D3EE&border_color=373052" alt="Estatísticas públicas do GitHub de Nappy" width="480">
+<p>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&labelColor=242830" alt="React">
+  <img src="https://img.shields.io/badge/Node.js-8CC84B?style=for-the-badge&labelColor=242830" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express-B9C3D0?style=for-the-badge&labelColor=242830" alt="Express">
+  <img src="https://img.shields.io/badge/GSAP-88CE45?style=for-the-badge&labelColor=242830" alt="GSAP">
+  <img src="https://img.shields.io/badge/Three.js-C5B5F4?style=for-the-badge&labelColor=242830" alt="Three.js">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&labelColor=242830" alt="Git">
 </p>
 
-## Conecte-se
+## Contato
 
-- [N7 System](https://n7system.com.br/)
-- [Meu GitHub](https://github.com/nappy77)
+[Site da N7 System](https://n7system.com.br/)
