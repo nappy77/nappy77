@@ -1,9 +1,9 @@
 <p align="center"><a href="https://iann-nappy-portfolio.vercel.app"><img src="./assets/capa.webp" alt="Nappy, desenvolvedor criativo e fundador da N7 System. Sites, sistemas, apps para Windows e 3D na web" width="100%"></a></p>
 
 <p align="center">
-<a href="https://iann-nappy-portfolio.vercel.app"><img src="./assets/b-folio.webp" height="42" alt="Meu portfólio"></a>&nbsp;
-<a href="https://www.instagram.com/n7system"><img src="./assets/b-ig.webp" height="42" alt="Instagram da N7 System"></a>&nbsp;
-<a href="https://n7system.com.br/"><img src="./assets/b-site.webp" height="42" alt="Site da N7 System"></a>
+<a href="https://iann-nappy-portfolio.vercel.app"><img src="./assets/b-folio.webp" height="36" alt="Meu portfólio"></a>&nbsp;
+<a href="https://www.instagram.com/n7system"><img src="./assets/b-ig.webp" height="36" alt="Instagram da N7 System"></a>&nbsp;
+<a href="https://n7system.com.br/"><img src="./assets/b-site.webp" height="36" alt="Site da N7 System"></a>
 </p>
 <br>
 
